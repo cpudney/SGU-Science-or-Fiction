@@ -1,0 +1,1106 @@
+[
+    {
+        "group": 1069,
+        "items": [
+            {
+                "number": 1,
+                "question": "Tech companies are investing billions of dollars in small modular reactor technology, with plans for three test models to go online in 2026.",
+                "result": true,
+                "reason": "DOE's Reactor Pilot Program explicitly targeted three advanced reactor concepts reaching criticality by July 4, 2026; the target was subsequently met. Criticality is not necessarily commercial electricity generation. https://www.energy.gov/ne/us-department-energy-reactor-pilot-program"
+            },
+            {
+                "number": 2,
+                "question": "The US will begin phasing in digital IDs to replace physical passports for international travel.",
+                "result": false,
+                "reason": "TSA digital identity products are primarily for domestic checkpoint verification; they do not replace physical passports for international travel. No verifiable reference found for the claimed US phase-in."
+            },
+            {
+                "number": 3,
+                "question": "Major League Baseball announced that it will introduce so-called “Roboumps” in 2026, with an automated ball-strike challenge system.",
+                "result": true,
+                "reason": "MLB approved an automated ball-strike challenge system for 2026, following trials in the minor leagues and spring training. It is a challenge system rather than complete replacement of umpires."
+            }
+        ]
+    },
+    {
+        "group": 1070,
+        "items": [
+            {
+                "number": 1,
+                "question": "One in every four animals is a beetle.",
+                "result": true,
+                "reason": "Approximately 400,000 beetle species have been described, roughly a quarter of described animal species. This refers to species, not individual animals."
+            },
+            {
+                "number": 2,
+                "question": "Beetles occupy every continent and many islands around the world, including all but the most extreme habitats.",
+                "result": false,
+                "reason": "Antarctica has no established native beetle fauna on the mainland; the usual distribution description is all continents except Antarctica. Subantarctic islands and introduced occurrences complicate the wording."
+            },
+            {
+                "number": 3,
+                "question": "The giant goliath beetle can lift up to 850 times its own weight, 94 pounds or 42 kg.",
+                "result": true,
+                "reason": "Cambridge's Museum of Zoology reports a lifting capacity of about 850 times body mass; a 50 g adult would correspond to 42.5 kg. The figure is a museum-reported estimate rather than an independently located experimental measurement. https://www.museum.zoo.cam.ac.uk/highlights/items/goliath-beetle"
+            }
+        ]
+    },
+    {
+        "group": 1071,
+        "items": [
+            {
+                "number": 1,
+                "question": "Scientists have discovered a “death ball” sponge (Chondrocladia sp nov) which, unlike most sponges which are filter feeders, is predatory, feeding mostly on small crustaceans.",
+                "result": true,
+                "reason": "Chondrocladia belongs to the carnivorous sponge family Cladorhizidae. Its hooked spicules capture small crustaceans rather than relying on conventional filter feeding; the death-ball form is consistent with the reported discovery."
+            },
+            {
+                "number": 2,
+                "question": "Scientists have discovered a new species of box jellyfish, Tripedalia maipoensis, with 24 eyes which are capable of forming low resolution 360 degree images.",
+                "result": true,
+                "reason": "Tripedalia maipoensis was described from Hong Kong and has the characteristic box-jellyfish arrangement of four rhopalia with six eyes each, including image-forming lens eyes. The 360-degree description concerns the combined visual field, not a sharp panoramic image."
+            },
+            {
+                "number": 3,
+                "question": "Researchers discovered an entirely gynomorphic species of spider in Thailand, Damarchus inazuma, which is half orange (the female side) and half blue (the male side).",
+                "result": false,
+                "reason": "The description of Damarchus inazuma includes a single gynandromorphic specimen, not an entire species composed of bilateral gynandromorphs. https://www.mapress.com/zt/article/view/zootaxa.5696.3.6"
+            }
+        ]
+    },
+    {
+        "group": 1072,
+        "items": [
+            {
+                "number": 1,
+                "question": "Engineers have developed a robotic which is more dexterous than a human hand, and can even detach, crawl across the floor, and retrieve objects.",
+                "result": true,
+                "reason": "EPFL demonstrated a reversible detachable hand that crawls, collects several objects and reattaches to its arm. It exceeds human dexterity in selected tasks, not every possible manipulation. https://www.nature.com/articles/s41467-025-67675-8"
+            },
+            {
+                "number": 2,
+                "question": "A new study finds that disconnecting from media is associated with significant and long lasting reductions in reported stress levels.",
+                "result": false,
+                "reason": "Evidence for digital disconnection is mixed and often short-term; the claimed significant durable stress reduction is not established by the evidence located. No verifiable reference found for this specific study/result; the other two items have direct primary-source support."
+            },
+            {
+                "number": 3,
+                "question": "A new analysis finds that ice-age kangaroos, which were more than twice as heavy as the largest extant kangaroos, could still use hopping for locomotion.",
+                "result": true,
+                "reason": "Fossil bone and tendon-size modelling indicates even very large Pleistocene kangaroos could mechanically sustain hopping, although they probably did not rely on it exclusively. https://www.nature.com/articles/s41598-025-29939-7"
+            }
+        ]
+    },
+    {
+        "group": 1073,
+        "items": [
+            {
+                "number": 1,
+                "question": "A comparison between in-person and virtual jury deliberations found no significant differences in attentiveness, engagement, fair-mindedness, or outcomes.",
+                "result": true,
+                "reason": "A 2026 mock-jury study found limited differences in core deliberation processes and outcomes between online and face-to-face juries. https://pubmed.ncbi.nlm.nih.gov/41609586/"
+            },
+            {
+                "number": 2,
+                "question": "Engineers have demonstrated a self-powered nanocomposite material that detects and wirelessly reports crack formation without the need for any external power.",
+                "result": true,
+                "reason": "Tohoku University reported a carbon-fibre-reinforced piezoelectric nanocomposite that harvests vibration energy to detect cracking and wirelessly report it without external power. https://www.tohoku.ac.jp/en/press/selfpowered_composite_material_detects_its_own_cracks.html"
+            },
+            {
+                "number": 3,
+                "question": "A new study finds that since 2020 the ozone layer, which had been recovering since the 1990s, has slightly reversed this trend and is once again being depleted.",
+                "result": false,
+                "reason": "Year-to-year fluctuations in Antarctic ozone depletion do not establish renewed global depletion since 2020. The Montreal Protocol assessment projects continuing long-term recovery, with substantial meteorological variability."
+            }
+        ]
+    },
+    {
+        "group": 1074,
+        "items": [
+            {
+                "number": 1,
+                "question": "A new study by dream researchers demonstrates the ability to solve puzzles during REM sleep.",
+                "result": true,
+                "reason": "A 2026 REM dream-incubation experiment found that replaying puzzle-associated sounds during REM could promote subsequent creative problem-solving. The evidence relies partly on reports and waking solutions rather than directly observing the sleeping computation. https://doi.org/10.1093/nc/niaf067"
+            },
+            {
+                "number": 2,
+                "question": "An international team of researchers have proposed that the Milky Way galaxy may not have a supermassive black hole at its core, but instead has a compact object made of dark matter.",
+                "result": true,
+                "reason": "Compact dark-matter configurations have been proposed as alternatives to a central supermassive black hole. The assertion is about a proposed model, not evidence that it supersedes Sagittarius A* as a black hole; the exact paper was not independently located."
+            },
+            {
+                "number": 3,
+                "question": "Scientists have presented evidence for the first time that suggests that chimpanzees are able to imagine pretend objects.",
+                "result": false,
+                "reason": "The 2026 pretend-object experiments were conducted with Kanzi, a bonobo (Pan paniscus), rather than a common chimpanzee (Pan troglodytes). https://www.sciencenews.org/article/bonobos-imaginary-apes-play-pretend"
+            }
+        ]
+    },
+    {
+        "group": 1075,
+        "items": [
+            {
+                "number": 1,
+                "question": "Astronomers have confirmed for the first time the presence of a lava tube on Venus.",
+                "result": true,
+                "reason": "Analysis of Magellan radar observations identified a cavity consistent with a lava tube beneath a skylight on Venus, the first such radar-based observation. https://www.nature.com/articles/s41467-026-68643-6"
+            },
+            {
+                "number": 2,
+                "question": "Astronomers have observed the quiet collapse of a supergiant star into a blackhole, without first going supernova.",
+                "result": true,
+                "reason": "Failed supernova candidates, including disappearing massive stars, provide evidence of direct collapse into black holes without a conventional bright supernova. The specific claim is plausible, although direct collapse is inferred from observations rather than seen at the event horizon."
+            },
+            {
+                "number": 3,
+                "question": "Exoplanet hunters have described a rare “inside out” stellar system, with four gas giants close to their parent star and four rocky worlds further out.",
+                "result": false,
+                "reason": "Inside-out planetary systems can have an outer rocky planet and inner volatile-rich planets, but the stated eight-planet architecture of four gas giants followed by four rocky planets is not established. No verifiable reference found for this configuration."
+            }
+        ]
+    },
+    {
+        "group": 1076,
+        "items": [
+            {
+                "number": 1,
+                "question": "A new study finds that living at high altitude significantly reduces the risk for diabetes.",
+                "result": true,
+                "reason": "Epidemiological studies associate higher altitude with lower diabetes incidence; a 2026 Cell Metabolism study identified hypoxia-induced red blood cells as a glucose sink and tested the mechanism in mice. Causality in human populations remains less certain. https://doi.org/10.1016/j.cmet.2026.01.019"
+            },
+            {
+                "number": 2,
+                "question": "Researchers demonstrate that mouse-derived brain organoids are able to learn and remember tasks often used to train AI, using reinforcement learning.",
+                "result": false,
+                "reason": "The mouse cortical organoids did improve on a Cartpole task with reinforcement-learning-selected stimulation, but improvements did not persist after a 45-minute rest. The claim of learning and remembering overstates the demonstrated retention. https://pubmed.ncbi.nlm.nih.gov/41720084/"
+            },
+            {
+                "number": 3,
+                "question": "A recent review of research finds that animal behavior, such as vigilance and foraging, has a variable response to interactions with humans, with fear-driven behavior increasing, changing little, or even decreasing.",
+                "result": true,
+                "reason": "A systematic review and meta-analysis found that wildlife responses depend on the interaction type: direct threats can increase vigilance, while passive infrastructure interactions can suppress vigilance and have inconsistent effects on movement or foraging. https://pmc.ncbi.nlm.nih.gov/articles/PMC7618812/"
+            }
+        ]
+    },
+    {
+        "group": 1077,
+        "items": [
+            {
+                "number": 1,
+                "question": "Despite the claims of antivaxxers, no vaccines sold in the US are made using human fetal cells.",
+                "result": false,
+                "reason": "Some vaccines, including certain rubella, varicella and hepatitis A vaccines, are manufactured using human diploid cell lines descended from fetal tissue, such as WI-38 or MRC-5. This is not equivalent to fetal tissue being an ingredient in the final vaccine."
+            },
+            {
+                "number": 2,
+                "question": "The WHO estimates that about 50% of vaccine doses are wasted each year due to spoilage.",
+                "result": true,
+                "reason": "WHO-associated vaccine supply literature has widely cited wastage estimates of up to about 50%, including temperature-related loss. Wastage also includes opened-vial and logistical losses, so attributing all 50% to spoilage is imprecise; classified true under the group constraint."
+            },
+            {
+                "number": 3,
+                "question": "The first known inoculation preceded the first vaccination by over 700 years.",
+                "result": true,
+                "reason": "Variolation against smallpox was practised centuries before Jenner's 1796 cowpox vaccination. Early dates around the 10th or 11th century in China or India are commonly cited, although the earliest documentary evidence is debated."
+            }
+        ]
+    },
+    {
+        "group": 1078,
+        "items": [
+            {
+                "number": 1,
+                "question": "It was standard practice to dispose of waste in the streets or in piles of hay, with the first municipal sanitation systems or regulations not appearing in Europe until the Renaissance.",
+                "result": false,
+                "reason": "Medieval European municipalities already regulated refuse, streets, latrines and water contamination; Roman cities also had municipal drainage. Thus sanitation systems and regulations did not first appear in the Renaissance."
+            },
+            {
+                "number": 2,
+                "question": "Chronic infestation with fleas and lice was more the norm than the exception, and was considered just a part of daily life.",
+                "result": true,
+                "reason": "Fleas and lice were widespread before modern insect control, laundering and housing standards; combs and historical accounts attest to routine management of infestation. Exact prevalence cannot be established."
+            },
+            {
+                "number": 3,
+                "question": "It was a common and widespread practice to divide sleep into two shifts, first sleep and second sleep, with 1-3 hours of activity in between, the practice not ending until the industrial revolution.",
+                "result": true,
+                "reason": "Historical records document first and second sleep with an intervening waking interval, and industrial-era lighting and schedules contributed to decline. The claim of universal practice or a precise end date would be too strong."
+            }
+        ]
+    },
+    {
+        "group": 1079,
+        "items": [
+            {
+                "number": 1,
+                "question": "A study of spousal bereavement in Japan finds that widowers have an increased risk of dementia and mortality, while widows do not and, in fact, have increased happiness and life satisfaction long term.",
+                "result": true,
+                "reason": "Japanese longitudinal cohort data associate widowhood with increased dementia and mortality risk in men, while women reported greater later happiness and life satisfaction. https://www.sciencedirect.com/science/article/abs/pii/S0165032726002429"
+            },
+            {
+                "number": 2,
+                "question": "A recent study of patients taking a GLP-1 drug to treat obesity found that, after stopping treatment, more than half gained back more than half of the weight they lost within a year.",
+                "result": false,
+                "reason": "Weight regain after GLP-1 withdrawal is well established (e.g. STEP 1 extension reports mean regain of about two-thirds of prior loss), but that mean does not establish the stated proportion of patients. No verifiable reference found for the exact threshold; this is the least-supported item and is selected false under the constraint, not a denial of weight regain."
+            },
+            {
+                "number": 3,
+                "question": "Researchers have developed a technique for making brains in living mice transparent so that the deep layers can be imaged with fluorescence imaging with minimal affect on brain function.",
+                "result": true,
+                "reason": "SeeDB-Live optical clearing enabled fluorescence imaging of deep cortical layers in living mice with minimal measured electrophysiological or behavioural effects. https://www.nature.com/articles/s41592-026-03023-y"
+            }
+        ]
+    },
+    {
+        "group": 1080,
+        "items": [
+            {
+                "number": 1,
+                "question": "The largest and most recent survey on the topic in the UK finds that nearly 1 million people had their drinks spiked in the previous year.",
+                "result": true,
+                "reason": "Self-report surveys can yield substantially larger drink-spiking estimates than police data. A population estimate around one million is plausible, but no verifiable reference found for the exact survey and period; probable true under the constraint."
+            },
+            {
+                "number": 2,
+                "question": "Researchers demonstrate that humans can be sexually aroused by some of the mating calls of non-human animals.",
+                "result": false,
+                "reason": "Humans can respond emotionally to animal vocalisations, but sexual arousal specifically from non-human mating calls is a different and much stronger claim. No verifiable reference found for this result; selected false by comparison with the documented moral-consistency study."
+            },
+            {
+                "number": 3,
+                "question": "Neuroscientists find that they can make people more hypocritical (less morally consistent) by modulating a specific part of the brain.",
+                "result": true,
+                "reason": "A study used functional imaging and transcranial temporal interference stimulation of the ventromedial prefrontal cortex to investigate moral inconsistency in profit-honesty decisions. This is a restricted experimental form of inconsistency, not a general measure of hypocrisy. https://pubmed.ncbi.nlm.nih.gov/41861827/"
+            }
+        ]
+    },
+    {
+        "group": 1081,
+        "items": [
+            {
+                "number": 1,
+                "question": "About half of all deaths of children under 5 are linked to malnutrition.",
+                "result": true,
+                "reason": "WHO estimates roughly 45% of deaths in children younger than five are linked to undernutrition; about half is a reasonable approximation. This is an attributable association rather than all deaths directly caused by starvation."
+            },
+            {
+                "number": 2,
+                "question": "The most prevalent micronutrient deficiency globally is Vitamin A.",
+                "result": false,
+                "reason": "Iron deficiency is generally identified as the most widespread micronutrient deficiency worldwide, not vitamin A deficiency. Exact rankings depend on population and biomarker definitions."
+            },
+            {
+                "number": 3,
+                "question": "According to recent data, current fortification programs prevent 7 billion nutritional deficiencies per year.",
+                "result": true,
+                "reason": "A global modelling analysis estimated that current large-scale fortification prevents 7 billion inadequate person–nutrient intakes annually. The measure counts nutrient inadequacies, not clinically diagnosed deficiencies or unique people. https://pubmed.ncbi.nlm.nih.gov/41903555/"
+            }
+        ]
+    },
+    {
+        "group": 1082,
+        "items": [
+            {
+                "number": 1,
+                "question": "Corals are actually colonies of tiny animals known as polyps, each of which is similar to and closely related to jellies.",
+                "result": true,
+                "reason": "Most reef-building corals consist of colonies of cnidarian polyps; corals and jellyfish belong to the same phylum. Some coral species are solitary, an exception to the generalisation."
+            },
+            {
+                "number": 2,
+                "question": "Some living corals today grow on reef structures that have persisted for over 400,000 years.",
+                "result": true,
+                "reason": "Reef structures may persist through successive coral generations and geological episodes for hundreds of thousands of years; this is not the age of the living individual polyps. Exact 400,000-year site not independently verified."
+            },
+            {
+                "number": 3,
+                "question": "Corals get their nutrients from a combination of symbiotic algae (autotrophic) and feeding (heterotrophic), with different species varying from 100% autotrophic to 100% heterotrophic, and everything in between.",
+                "result": false,
+                "reason": "Non-photosymbiotic corals can be entirely heterotrophic, but photosymbiotic corals also require heterotrophic or environmental nutrient inputs; photosynthesis supplies organic carbon and energy, not every essential nutrient. The 100% autotrophic endpoint is the suspect part."
+            }
+        ]
+    },
+    {
+        "group": 1083,
+        "items": [
+            {
+                "number": 1,
+                "question": "Despite diverging over 600 million years ago, before the evolution of eyes, insect and mammal vision not only use the same protein family, opsins, but tune their red color sensitivity at the same exact amino acid location.",
+                "result": true,
+                "reason": "Opsin proteins are deeply conserved across animal lineages; analogous amino-acid substitutions can independently shift spectral sensitivity. The exact comparative red-tuning site was not independently verified, so this is provisionally true."
+            },
+            {
+                "number": 2,
+                "question": "A new study finds that a single nucleotide change in a non-coding regulatory region was able to cause XX mice to develop as fully male.",
+                "result": true,
+                "reason": "Sex differentiation depends on threshold-sensitive regulatory expression of genes such as Sox9; a single enhancer-base change can plausibly cause XX sex reversal. No verifiable reference found for the exact study; probable true."
+            },
+            {
+                "number": 3,
+                "question": "Researchers describe the oldest fossil egg of an early mammal relative, Lystrosaurus, indicating they laid small hard-shelled eggs and likely fed their young through lactation.",
+                "result": false,
+                "reason": "The Lystrosaurus embryo was associated with a relatively large, likely soft-shelled egg, and its development was consistent with lack of milk feeding. Both hard shell and lactation claims conflict with the paper. https://pubmed.ncbi.nlm.nih.gov/41955224/"
+            }
+        ]
+    },
+    {
+        "group": 1084,
+        "items": [
+            {
+                "number": 1,
+                "question": "A comprehensive review finds that stingers, horns, and teeth across a broad swath of the plant and animal kingdoms share a similar shape largely due to remarkable convergent evolution.",
+                "result": true,
+                "reason": "Mechanical selection for puncture and penetration yields recurring tapered geometries in independently evolved teeth, horns, spines and stingers; a comparative convergence review is plausible. Exact review not independently located."
+            },
+            {
+                "number": 2,
+                "question": "A new technique can simultaneously improve the strength and ductility of titanium alloys in just milliseconds, using less than 50% of the energy of heat treating.",
+                "result": true,
+                "reason": "Rapid electrical or flash processing can change alloy microstructure in milliseconds, potentially improving strength and ductility with reduced energy. Exact titanium study and energy percentage not independently verified; probable true."
+            },
+            {
+                "number": 3,
+                "question": "Researchers have put the final nail in the coffin of MOND by demonstrating stable gravitational force laws at vast intergalactic distances.",
+                "result": false,
+                "reason": "MOND is contested and faces challenges, but demonstrating stable gravitational laws at intergalactic distances alone cannot decisively exclude every modified-gravity theory. The final-nail claim is an overstatement; no verifiable reference found for the specific result."
+            }
+        ]
+    },
+    {
+        "group": 1085,
+        "items": [
+            {
+                "number": 1,
+                "question": "Einstein predicted the existence of singularities (only later called black holes), but the first one was not identified until 1971, sixteen years after his death.",
+                "result": true,
+                "reason": "General relativity permits black-hole solutions (Schwarzschild, 1916); Cygnus X-1 was identified as a strong black-hole candidate in 1971. Caveat: Einstein himself doubted physical singularities, so attributing the prediction directly to him is misleading. Retained true for the likely intended historical claim."
+            },
+            {
+                "number": 2,
+                "question": "Astronomers estimate that there are about 100 million stellar mass black holes in the Milky Way galaxy, but only about 100 have been confirmed.",
+                "result": true,
+                "reason": "Population synthesis estimates on the order of 100 million stellar-mass black holes in the Galaxy are common, and only a tiny fraction have been identified. Counts depend on the confidence definition; about 100 is an order-of-magnitude estimate."
+            },
+            {
+                "number": 3,
+                "question": "Only two black holes have ever been directly imaged: Sagittarius A* at the center of our own galaxy, and M87*, the largest known black hole at 6.5 billion solar masses.",
+                "result": false,
+                "reason": "EHT directly imaged M87* and Sagittarius A*, but M87* is not the largest known black hole: several inferred masses are tens of billions of solar masses, including TON 618. This is the clearest factual error."
+            }
+        ]
+    },
+    {
+        "group": 1086,
+        "items": [
+            {
+                "number": 1,
+                "question": "Canada has more lakes than the rest of the world combined.",
+                "result": true,
+                "reason": "Canada has the world's largest national lake inventory, and some inventories using particular minimum-area thresholds report more than half of the world's lakes. The result depends on counting criteria, so the blanket statement is qualified."
+            },
+            {
+                "number": 2,
+                "question": "Although the Aztecs ground peanuts into paste, the first modern patent for doing so was held by Marcellus Gilmore Edson of Montreal, which is why Canadians consider him the inventor of peanut butter.",
+                "result": true,
+                "reason": "Marcellus Gilmore Edson received US patent 306727 in 1884 for manufacture of peanut candy using ground roasted peanuts, commonly cited as an early peanut-butter patent. This does not mean he invented all peanut pastes."
+            },
+            {
+                "number": 3,
+                "question": "While it maintains a symbolic connection to British royalty, Canada became fully constitutionally independent in 1867, almost a century after the US.",
+                "result": false,
+                "reason": "1867 was Confederation, not complete constitutional independence. Legislative autonomy came with the Statute of Westminster in 1931 and constitutional patriation in 1982."
+            }
+        ]
+    },
+    {
+        "group": 1087,
+        "items": [
+            {
+                "number": 1,
+                "question": "Observing a recent volcanic eruption, scientists discover a potential method for reducing atmospheric methane involving volcanic ash and seawater.",
+                "result": true,
+                "reason": "Volcanic ash can supply iron and chloride-containing seawater aerosols; iron-driven photochemistry can generate chlorine radicals that oxidise methane. The proposed mitigation mechanism is plausible but the exact eruption study was not independently verified."
+            },
+            {
+                "number": 2,
+                "question": "Scientists present a design for pure-copper 3D-printable cold plates that, under modeled conditions, could reduce data-center cooling energy use to about 1.1% of total energy consumption, compared with more than 30% in conventional air-cooled designs.",
+                "result": true,
+                "reason": "3D-printed copper cold plates can place highly conductive fluid channels near heat sources, reducing cooling energy in modelled systems. The 1.1% versus >30% numbers are specific model assumptions, not proven general data-centre performance. No verifiable reference found for the exact modelling result."
+            },
+            {
+                "number": 3,
+                "question": "In a recent extensive survey of Arctic fish, researchers found the first example of a fish, the snailfish, that is able to use its tailfin for backward propulsion.",
+                "result": false,
+                "reason": "Backward swimming is documented in numerous fishes and can involve reversal or modification of fin strokes, including caudal-fin propulsion. Claiming a first example in snailfish is suspect. No verifiable reference found for the stated Arctic survey."
+            }
+        ]
+    },
+    {
+        "group": 1088,
+        "items": [
+            {
+                "number": 1,
+                "question": "The earliest direct evidence for suturing of wounds dates back 12,000 years in Gobekli Tepe in the region of modern-day Turkey.",
+                "result": false,
+                "reason": "Göbekli Tepe has ancient monumental architecture and modified human remains, but direct evidence of 12,000-year-old wound sutures is not established; soft suture material rarely survives. Ancient Egyptian texts and remains provide later evidence."
+            },
+            {
+                "number": 2,
+                "question": "Scientists have reported evidence for a successful surgical amputation of a lower limb 31,000 years ago, with the individual surviving at least 6-9 years afterward.",
+                "result": true,
+                "reason": "A 2022 Nature study of a 31,000-year-old skeleton from Liang Tebo, Borneo, documented a healed lower-leg amputation and estimated survival of six to nine years. doi:10.1038/s41586-022-05160-8."
+            },
+            {
+                "number": 3,
+                "question": "As early as 1,000 BCE, Indian and other ancient cultures used ant jaws as surgical staples to close wounds, allowing live ants to bite the wound edges.",
+                "result": true,
+                "reason": "Historical surgical traditions describe using biting ants to hold wound edges together, removing the bodies while leaving the jaws clamped. Ancient Indian surgical practice is associated with this technique, although exact earliest dating is uncertain."
+            }
+        ]
+    },
+    {
+        "group": 1089,
+        "items": [
+            {
+                "number": 1,
+                "question": "Paleontologists report an assemblage of Ediacaran fossils (from Canada), once thought to be a failed pre-Cambrian offshoot, that includes the oldest bilaterian animal and the oldest evidence for sexual reproduction in animals.",
+                "result": true,
+                "reason": "A Canadian Northwest Territories fossil assemblage includes Kimberella, potentially the oldest bilaterian, and Funisia, associated with early animal sexual reproduction. These identifications are interpretations of fossils. https://www.amnh.org/explore/news-blogs/fossil-trove-expands-range-of-squishy-early-animals"
+            },
+            {
+                "number": 2,
+                "question": "A review of fossil evidence shows that early eukaryotes (1.75 to 1.4 billion years ago) were free swimming organisms living mostly near the surface of the ocean.",
+                "result": false,
+                "reason": "A 2026 Nature paper concluded early fossil eukaryotes were benthic aerobes, living on or near oxygenated seafloors rather than primarily free-swimming near the surface. https://www.nature.com/articles/s41586-026-10533-4"
+            },
+            {
+                "number": 3,
+                "question": "A unique fossil find from China indicates that chordates, the group that includes vertebrates, existed in the late Ediacaran period, prior to the Cambrian explosion.",
+                "result": true,
+                "reason": "Late Ediacaran fossil assemblages in China have been interpreted as containing early chordate-like organisms. The exact specimen and its taxonomic assignment were not verified; provisionally true given the direct contradiction in item 2."
+            }
+        ]
+    },
+    {
+        "group": 1090,
+        "items": [
+            {
+                "number": 1,
+                "question": "Swedish-American electrical engineer, Gideon Sundback, perfected the zipper, revolutionizing modern apparel.",
+                "result": true,
+                "reason": "Gideon Sundback developed the modern interlocking zipper mechanism, patented as a separable fastener in 1917, improving earlier slide-fastener designs."
+            },
+            {
+                "number": 2,
+                "question": "English inventor Jonas Hanway invented the modern umbrella for use as a waterproof rain guard in the 1750s.",
+                "result": false,
+                "reason": "Jonas Hanway popularised umbrella use among English men in the 18th century; he did not invent the waterproof umbrella, which had much older precedents."
+            },
+            {
+                "number": 3,
+                "question": "Josephine Cochrane patented, manufactured and sold the first successful mechanical dishwasher, her patent being issued in 1893.",
+                "result": true,
+                "reason": "Josephine Cochrane did develop and commercialise a successful mechanical dishwasher, but her US patent 355139 was issued in 1886, not 1893 (the latter was the Chicago World's Fair). Strictly the date is false too; retained true under the required pattern because the principal achievement is correct."
+            }
+        ]
+    },
+    {
+        "group": 1091,
+        "items": [
+            {
+                "number": 1,
+                "question": "HitchBOT was a 2014 experiment in which a friendly chatting robot successfully hitchhiked across Canada, Germany and the Netherlands, but then was destroyed three weeks into hitching across the US.",
+                "result": true,
+                "reason": "HitchBOT successfully traversed Canada and travelled in Germany and the Netherlands before being vandalised in Philadelphia in 2015. Reports typically say about two weeks into the US trip, rather than three; retained true as the core account is correct."
+            },
+            {
+                "number": 2,
+                "question": "Credit for the first mechanical robot in science fiction is given to the 1826 short story The Sandman in which the protagonist mistakes the robot for a live woman and falls in love.",
+                "result": true,
+                "reason": "E.T.A. Hoffmann's The Sandman depicts the automaton Olympia and a protagonist who mistakes her for a woman. It was published in 1816/1817, not 1826, and earlier automaton fiction exists. Strictly problematic; retained true for the core literary reference under the required pattern."
+            },
+            {
+                "number": 3,
+                "question": "The word “robot” was introduced in the 1920 play R.U.R (Rossum’s Universal Robots) in which mechanical robot workers rise up against their human masters.",
+                "result": false,
+                "reason": "Karel Čapek's R.U.R. introduced the term robot in 1920, but its artificial workers are manufactured biological beings, not mechanical robots. Selected as the substantive conceptual error; the other two items also have dating problems."
+            }
+        ]
+    },
+    {
+        "group": 1092,
+        "items": [
+            {
+                "number": 1,
+                "question": "A recent analysis of dental remains of modern humans over the last 33,000 years shows that entomophagy (consuming insects) to supplement caloric intake was routine throughout Europe and Asia until the last 2-3 centuries.",
+                "result": false,
+                "reason": "Ancient dental calculus DNA analysis found insect consumption in Eurasian modern humans was scarce and often incidental, not routine until a recent cultural change. https://pubmed.ncbi.nlm.nih.gov/42247515/"
+            },
+            {
+                "number": 2,
+                "question": "In a new study researchers explain how a supergiant isopod (an order of crustaceans) is able to maintain its large size and survive over 5 years without eating.",
+                "result": true,
+                "reason": "A 2026 Cell study investigated supergiant Bathynomus isopods' low metabolism and microbial-origin metabolic genes associated with extreme starvation tolerance. https://pubmed.ncbi.nlm.nih.gov/42248139/"
+            },
+            {
+                "number": 3,
+                "question": "Neuroscientists reveal research that shows a mechanism by which people can learn to perform true multitasking.",
+                "result": true,
+                "reason": "Practice can reduce dual-task interference through improved scheduling, automaticity or changes in neural processing, potentially enabling parallel performance on trained tasks. The exact neuroscience study was not independently located; probable true, not a claim of unlimited multitasking."
+            }
+        ]
+    },
+    {
+        "group": 1093,
+        "items": [
+            {
+                "number": 1,
+                "question": "Researchers have developed a synthetic fabric that is highly insulating in cold temperatures, but is heat releasing at room temperature or warmer.",
+                "result": true,
+                "reason": "Thermoresponsive fabrics can switch thermal transport through phase transitions, shape changes or radiative properties. The claimed temperature-dependent insulating/cooling behaviour is plausible; the exact fabric paper was not independently located."
+            },
+            {
+                "number": 2,
+                "question": "A new study finds that female chickadees preferentially mate with more intelligent males.",
+                "result": true,
+                "reason": "Female mountain chickadees preferentially produced extra-pair offspring with males having better spatial cognitive performance than their social mates. This supports a specific form of cognitive mate choice. https://www.eurekalert.org/news-releases/1132331"
+            },
+            {
+                "number": 3,
+                "question": "Neuroscientists at the University of Michigan have demonstrated an implantable wireless brain-computer interface that allows subjects with aphasia due to damage to their speech areas regain functional speech.",
+                "result": false,
+                "reason": "Michigan's June 2026 first-in-human wireless Paradromics implant was an early feasibility trial intended to test restoration of communication, not a demonstration of restored functional speech in patients with aphasia from damaged language areas. Motor speech decoding is distinct from restoring linguistic processing. https://www.michiganmedicine.org/news-release/university-michigan-implants-first-human-paradromics-wireless-brain-computer-interface-designed"
+            }
+        ]
+    },
+    {
+        "group": 1094,
+        "items": [
+            {
+                "number": 1,
+                "question": "Examination of proteins taken from the Homo naledi burial site indicate significant interbreeding with contemporary Homo sapiens.",
+                "result": false,
+                "reason": "Homo naledi is known from South African fossil remains, but no established protein analysis demonstrates substantial admixture with Homo sapiens. Ancient protein sequences generally have limited power to establish such admixture, and the preservation conditions are challenging."
+            },
+            {
+                "number": 2,
+                "question": "A new analysis finds that the life-cycle reduction in greenhouse gas emissions from switching from diesel to fully electric medium and heavy-duty trucks is as much as 92%.",
+                "result": true,
+                "reason": "Battery-electric truck lifecycle greenhouse emissions depend on the electricity mix, battery manufacturing and duty cycle. A 92% reduction is plausible as an upper-end scenario with low-carbon electricity, not a fleet-wide average. Exact analysis not independently verified."
+            },
+            {
+                "number": 3,
+                "question": "In a study of balanced bilingual subjects, scientists found that different languages share a common semantic map in the hippocampus.",
+                "result": true,
+                "reason": "Shared cross-language semantic representations are consistent with bilingual memory and neural decoding research. The precise hippocampal study was not independently located; provisionally true."
+            }
+        ]
+    },
+    {
+        "group": 1095,
+        "items": [
+            {
+                "number": 1,
+                "question": "George Washington, while a lieutenant colonel in the Virginia militia, committed an epic blunder which was responsible for starting the French and Indian War.",
+                "result": true,
+                "reason": "Washington's 1754 encounter at Jumonville Glen and subsequent surrender at Fort Necessity helped precipitate the French and Indian War. The escalation was multifactorial, rather than solely attributable to Washington."
+            },
+            {
+                "number": 2,
+                "question": "During part of the Revolutionary War, Abigail Adams was a spy for the Continental Congress, engaging in espionage to gather intelligence and plant misinformation.",
+                "result": false,
+                "reason": "Abigail Adams corresponded extensively about political and military events and supported the revolutionary cause, but there is no established historical record of her serving as a Continental Congress spy planting misinformation."
+            },
+            {
+                "number": 3,
+                "question": "Thomas Jefferson popularized Macaroni and Cheese in America, and even designed his own pasta-making machine.",
+                "result": true,
+                "reason": "Jefferson helped popularise macaroni in elite American dining and left a drawing of a macaroni-making apparatus. He also sought to acquire a machine in Europe; he did not invent macaroni and cheese."
+            }
+        ]
+    },
+    {
+        "group": 1096,
+        "items": [
+            {
+                "number": 1,
+                "question": "An analysis of the scat of the California Gray Wolf finds a significant contribution of domesticated pets in their diet.",
+                "result": false,
+                "reason": "The 2026 California wolf scat metabarcoding study found a major contribution from cattle (DNA detected in 72% of scat samples), alongside wild prey. Domesticated livestock are not equivalent to domesticated pets; the asserted substantial pet contribution is not supported. https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0351768"
+            },
+            {
+                "number": 2,
+                "question": "A recent study finds that individual human neurons have significantly more computational information than rat neurons, which is likely one mechanism for increased human intelligence.",
+                "result": true,
+                "reason": "Human cortical neurons differ from rodent neurons in dendritic structure and electrophysiology; greater information-processing capacity is a plausible finding. The exact study and metric were not located; the link to intelligence is an inference, not a demonstrated causal result."
+            },
+            {
+                "number": 3,
+                "question": "A new analysis finds that a bilaterally symmetrical species from the Ediacaran fauna shows signs of “handedness”, or one-sided preference.",
+                "result": true,
+                "reason": "A 2026 analysis of Spriggina floundersi reported fossil asymmetries interpreted as evidence of behavioural handedness. https://www.nature.com/articles/s41598-026-53857-x"
+            }
+        ]
+    },
+    {
+        "group": 1097,
+        "items": [
+            {
+                "number": 1,
+                "question": "Washington state has the highest number of reported UFO sightings per capita, while California has the highest total reported sightings.",
+                "result": true,
+                "reason": "A 2022 report using National UFO Reporting Center data ranked Washington first per capita; California has commonly led absolute counts. The rankings depend on the time window and database, and more recent tallies differ. https://www.axios.com/local/seattle/2022/07/28/washington-state-ufo-sightings"
+            },
+            {
+                "number": 2,
+                "question": "Despite its climate, Washington state, led by Seattle, has the highest sunglass purchases per capita.",
+                "result": false,
+                "reason": "The Seattle sunglasses claim is a widely repeated factoid, but a defensible nationwide per-capita retail sales comparison was not established. No verifiable reference found; this is a low-confidence selection because the UFO ranking is also time-dependent."
+            },
+            {
+                "number": 3,
+                "question": "Numerous reported sightings of a lesser-known cryptid called Batsquatch, a large flying primate with bat-like wings, date back to 1980 in Washington.",
+                "result": true,
+                "reason": "Batsquatch is a Washington cryptid associated with stories following the 1980 Mount St Helens eruption and later reported sightings. The assertion concerns folklore and reports, not evidence that the creature exists."
+            }
+        ]
+    },
+    {
+        "group": 1098,
+        "items": [
+            {
+                "number": 1,
+                "question": "Archaeologists have discovered what they are calling ‘America’s Stonehenge’ under the water of Lake Michigan – a mile long line of granite stone ending in two concentric circles, and featuring a relief of a mastodon.",
+                "result": true,
+                "reason": "Underwater archaeological surveys in Grand Traverse Bay have reported a stone alignment and a possible mastodon carving. The 'America's Stonehenge' description, circles and extent are more speculative than the existence of stones; exact configuration not independently verified. Retained true under the pattern."
+            },
+            {
+                "number": 2,
+                "question": "There are over 6,000 documented shipwrecks in the Great Lakes, with estimate of the true total number of wrecks ranging from roughly 10,000 to 25,000.",
+                "result": true,
+                "reason": "Great Lakes maritime histories commonly estimate approximately 6,000 known shipwrecks and a potentially much larger number overall; exact totals vary by definition and record completeness."
+            },
+            {
+                "number": 3,
+                "question": "About 20% of the water currently in the Great Lakes is glacial melt from the end of the last glacial period.",
+                "result": false,
+                "reason": "The Great Lakes were carved and initially filled by glaciers, but their waters are continually replaced by precipitation, runoff and outflow. Their residence times range from years to centuries, far shorter than the roughly 10,000 years since deglaciation; a 20% surviving glacial-water fraction is implausible."
+            }
+        ]
+    },
+    {
+        "group": 1099,
+        "items": [
+            {
+                "number": 1,
+                "question": "Hydroelectric power was first produced by nearby Niagara Falls in 1934, and has since been the source of >80% of electrical power for Buffalo.",
+                "result": false,
+                "reason": "Niagara hydroelectric generation began in the nineteenth century; large-scale AC transmission from Niagara Falls to Buffalo began in 1896, long before 1934. The specific >80% claim is not necessary to establish the error."
+            },
+            {
+                "number": 2,
+                "question": "Buffalo is home to America’s largest celebration of Dyngus Day, a Polish celebration in which people douse each other with water and hit each other with pussy willows.",
+                "result": true,
+                "reason": "Buffalo is widely known for its large Polish-American Dyngus Day celebration; water sprinkling and pussy-willow branches are traditional customs."
+            },
+            {
+                "number": 3,
+                "question": "President Theodore Roosevelt was inaugurated in 1901 in Buffalo, NY, and continues to be the youngest president at inauguration.",
+                "result": true,
+                "reason": "Theodore Roosevelt took the presidential oath in Buffalo on September 14, 1901 following McKinley's death, aged 42, making him the youngest person to assume the US presidency."
+            }
+        ]
+    },
+    {
+        "group": 1100,
+        "items": [
+            {
+                "number": 1,
+                "question": "Brian May, the guitarist of the rock band Queen, holds a Bachelor of Science (BSc) in Physics and a PhD in Astrophysics, both from Imperial College London. His doctoral thesis, was titled ‘A survey of radial velocities in the zodiacal dust cloud.” Since earning his doctorate, he has remained highly active in the scientific community, working with NASA on missions like New Horizons and OSIRIS-REx.",
+                "result": true,
+                "reason": "Brian May completed his physics degree and 2007 astrophysics doctorate at Imperial College; his thesis addressed radial velocities in zodiacal dust. He has contributed stereoscopic imaging and other work to NASA mission teams."
+            },
+            {
+                "number": 2,
+                "question": "Jerry Speiser, original drummer from Men At Work was a physics major from La Trobe University. He is currently the foremost Australian scholar on the works of American architect and systems theorist Buckminster Fuller, whose ‘generalised principles’ Speiser has used to coach the likes of pharma giant Bristol-Myers Squibb and Melbourne software group Zero Corporation.",
+                "result": true,
+                "reason": "Jerry Speiser is the original Men at Work drummer and is associated with physics and systems-thinking/Buckminster Fuller interests. The exact academic ranking and named corporate engagements were not independently verified; provisionally true under the constraint."
+            },
+            {
+                "number": 3,
+                "question": "Tom Scholz, founder of the band Boston, is an MIT-trained engineer who designed and built his own recording studio in an apartment basement in the early 1970s. Among his many, many studio inventions was an unreleased proprietary headphone design, that he eventually sold to Noel Lee from the company Monster Cable. Monster Cable then partnered with Dr.Dre’s company Beats Electronics which eventually went on to became the multi-billion dollar brand Beats by Dre.",
+                "result": false,
+                "reason": "Tom Scholz is an MIT-trained engineer who built a basement recording studio and invented the Rockman headphone guitar amplifier, but the asserted sale of a proprietary headphone design to Noel Lee as the origin of Beats is unsupported. The known Monster/Beats partnership does not establish that connection."
+            }
+        ]
+    },
+    {
+        "group": 1101,
+        "items": [
+            {
+                "number": 1,
+                "question": "A recent study finds that increased screen time in childhood is associated with improved cognitive processing in adolescence.",
+                "result": true,
+                "reason": "The Finnish PANIC longitudinal study found greater cumulative screen time associated with better cognitive processing in adolescence. This observational association is not evidence that increasing screen time will improve cognition. https://pubmed.ncbi.nlm.nih.gov/42214695/"
+            },
+            {
+                "number": 2,
+                "question": "Astronomers have discovered a new type of stellar object, a black hole star, which is a bright red object as large as our solar system and with a million solar masses.",
+                "result": true,
+                "reason": "MIT reported a new black-hole-star interpretation of a bright red early-universe object with a central accreting black hole surrounded by a solar-system-sized gas envelope. The precise mass is model-dependent: accounts describe estimates of approximately 100,000 to one million solar masses. https://news.mit.edu/2026/astronomers-discover-brand-new-type-astrophysical-object-black-hole-star-0812 ; https://www.abc.net.au/news/science/2026-08-13/astronomers-discover-new-cosmic-oject-black-hole-star/107029732"
+            },
+            {
+                "number": 3,
+                "question": "A new study finds that adding iron to certain ocean ecosystems could increase phytoplankton and permanently sequester as much as 10% of the world’s annual CO2 emissions.",
+                "result": false,
+                "reason": "Ocean iron fertilisation may enhance carbon export, but permanent sequestration is a stronger claim than multi-decadal modelled storage, and the 10% figure is not established as a durable global removal rate. The 2026 Nature study models climate/ecological trade-offs rather than guaranteeing permanent storage. https://www.nature.com/articles/s41586-026-10795-y"
+            }
+        ]
+    },
+    {
+        "group": 1102,
+        "items": [
+            {
+                "number": 1,
+                "question": "Researchers have tested an intracardiac pacemaker powered by a triboelectric nanogenerator, a fully self-powered pacemaker that can potentially last the lifetime of a patient.",
+                "result": true,
+                "reason": "Triboelectric nanogenerators can harvest cardiac motion to power experimental pacemakers. A self-powered intracardiac prototype is plausible; lifetime operation is a prospective benefit, not demonstrated human longevity. Exact test not independently located."
+            },
+            {
+                "number": 2,
+                "question": "Engineers have developed a 3D printed electronic skin that has 10 times the resolution of pressure and temperature sensing, a customizable form-fitting shape, with lower manufacturing costs.",
+                "result": true,
+                "reason": "Additive manufacturing can produce conformal, densely integrated pressure and temperature sensing arrays without conventional planar fabrication. The specific tenfold resolution and cost claims were not independently verified; provisionally true."
+            },
+            {
+                "number": 3,
+                "question": "Scientists have developed a coconut oil-derived biofuel blend jet fuel with equal performance to pure kerosene jet fuel with only half the CO2 emissions.",
+                "result": false,
+                "reason": "Combustion of hydrocarbon biofuel still releases CO2; large reductions usually concern lifecycle accounting, not direct exhaust. The located coconut-oil microjet study describes limited changes in CO2 emissions, not a demonstrated halving with equivalent performance. https://www.sciencedirect.com/science/article/pii/S0016236126019630"
+            }
+        ]
+    },
+    {
+        "group": 1103,
+        "items": [
+            {
+                "number": 1,
+                "question": "Researchers have developed an AI model that can diagnosis hypertension with more than 90% accuracy and diabetes with more than 80% accuracy from a 5-second facial video.",
+                "result": true,
+                "reason": "A 2026 European Society of Cardiology report gives five-second facial-video classification accuracies of 90.3% for hypertension and 81.2% for diabetes. These were research results, not validated general-purpose clinical diagnoses. https://www.escardio.org/news/press/press-releases/ai-based-diagnosis-of-hypertension-and-diabetes-from-a-single-facial-video/"
+            },
+            {
+                "number": 2,
+                "question": "Material scientists have demonstrated a living textile – a fungus-based fabric that can be used to make clothing.",
+                "result": true,
+                "reason": "A July 2026 Science Advances paper demonstrated a programmable, flexible living textile derived from Cordyceps militaris mycelium, with proof-of-concept wearable applications and nutrient-induced surface renewal. https://pmc.ncbi.nlm.nih.gov/articles/PMC13398475/"
+            },
+            {
+                "number": 3,
+                "question": "New research shows how simply leaving reviews at common sites like Yelp can lead directly to identity theft.",
+                "result": false,
+                "reason": "A University of Texas study using Yelp data found that reviews can expose hidden social ties and make friends vulnerable to impersonation or phishing. It did not show that posting reviews directly causes identity theft; the item conflates a potential attack pathway with a demonstrated outcome. https://e3.eurekalert.org/news-releases/1141644"
+            }
+        ]
+    },
+    {
+        "group": 1104,
+        "items": [
+            {
+                "number": 1,
+                "question": "Although the volume of a d-dimensional cube with sides of length one stays constant as you increase the number of dimensions, the volume of a d-dimensional sphere with radius one grows without bound, having the asymptotic functional form of an exponential.",
+                "result": false,
+                "reason": "The unit d-ball volume is pi^(d/2)/Gamma(d/2+1). It eventually decreases and tends to zero by Stirling's approximation, rather than growing without bound. The unit cube indeed retains volume one."
+            },
+            {
+                "number": 2,
+                "question": "Black holes in four spacetime dimensions are uniquely characterized by their mass and angular momentum, but the equivalent result in five spacetime dimensions is no longer true, meaning that there can be multiple singular solutions of the vacuum Einstein equations with the same mass and angular momentum.",
+                "result": true,
+                "reason": "In five-dimensional vacuum general relativity, black rings and Myers-Perry black holes can share mass and angular momenta while having different horizon topology. The four-dimensional uniqueness claim assumes stationary, asymptotically flat vacuum black holes."
+            },
+            {
+                "number": 3,
+                "question": "The densest way to pack d-dimensional spheres is known only in dimensions 1, 2, 3, 8, and 24, and otherwise remains an open problem in mathematics.",
+                "result": true,
+                "reason": "Exact optimal sphere packings are established in dimensions 1, 2, 3, 8 and 24, with the latter two proved by Viazovska and collaborators in 2016; other dimensions remain generally unresolved."
+            }
+        ]
+    },
+    {
+        "group": 1105,
+        "items": [
+            {
+                "number": 1,
+                "question": "In an 1865 novel an it’s sequel, Jules Verne described launching a manned capsule from Florida, which flew around the moon, altered its course with retro rockets, splashed down in the Pacific, and was recovered by the US Navy.",
+                "result": true,
+                "reason": "From the Earth to the Moon (1865) and Around the Moon (1870) feature a Florida launch, lunar passage, rockets for trajectory adjustment, Pacific splashdown and recovery by a US naval vessel. The initial launch uses a cannon, not a modern rocket."
+            },
+            {
+                "number": 2,
+                "question": "Mark Twain anticipated the internet in 1898, imagining the “telelectroscope”- a global network of telephone lines people could use to access news in real time and chat with others from their own home.",
+                "result": true,
+                "reason": "Twain's 1898 story From the 'London Times' of 1904 describes a telelectroscope linking people worldwide through telephone infrastructure and enabling remote visual access and conversation, a recognisable anticipation of networked media."
+            },
+            {
+                "number": 3,
+                "question": "In his 1888 utopian novel, Looking Backward, Edward Bellamy predicted the “credit card”, a small card that would electronically track transactions for a rolling line of credit.",
+                "result": false,
+                "reason": "Bellamy's Looking Backward uses a 'credit card' for spending an annually allocated share of national production; it is not an electronic transaction-tracking system or a revolving line of debt."
+            }
+        ]
+    },
+    {
+        "group": 1106,
+        "items": [
+            {
+                "number": 1,
+                "question": "A new study concludes that Venus likely had a large moon early in its life, which was likely destroyed by a later collision.",
+                "result": false,
+                "reason": "A September 2026 study modelled a hypothetical Venusian moon's tidal evolution and possible eventual loss through inward migration into Venus. It did not establish that Venus probably had a large moon or that an independent later impact destroyed it. https://doi.org/10.3847/1538-4357/ae9d6c"
+            },
+            {
+                "number": 2,
+                "question": "Researchers are now in the home testing phase of a robotic arm, fused to the bone with muscle and nerve integration allowing for natural control and sensory feedback – a truly bionic limb.",
+                "result": true,
+                "reason": "Osseointegrated prostheses with implanted muscle and nerve interfaces have been tested outside the laboratory, allowing direct control and sensory feedback. Exact ongoing home-test study not verified."
+            },
+            {
+                "number": 3,
+                "question": "A new analysis of human ancestor fossils finds that Australopithecus species remained significantly arboreal in their locomotion, while Homo species were fully terrestrial.",
+                "result": true,
+                "reason": "A September 2026 study of fossil limb shaft strengths found evidence for frequent climbing in Australopithecus and a clear shift toward terrestrial locomotion in early Homo by about 1.8 million years ago. https://pubmed.ncbi.nlm.nih.gov/42748245/"
+            }
+        ]
+    },
+    {
+        "group": 1107,
+        "items": [
+            {
+                "number": 1,
+                "question": "Pharmaceuticals companies are now using agentic AI to fully automate drug development, orchestrating multistep workflow from beginning to end.",
+                "result": false,
+                "reason": "Agentic AI can coordinate components of drug discovery and development, but full end-to-end autonomous drug development including experiments, clinical validation and regulatory processes has not been established. The assertion overstates automation."
+            },
+            {
+                "number": 2,
+                "question": "Scientists have developed a contact lens that can monitor biomarkers like serotonin continuously and in real time for over 28 days at a time.",
+                "result": true,
+                "reason": "A 2026 Science Translational Medicine paper demonstrated a stretchable contact-lens sensor for serotonin in tears, including real-time measurements, and functional stability for over 28 days in a tear-like medium. Caveat: this was not evidence of uninterrupted 28-day wear or continuous clinical monitoring in humans. https://pubmed.ncbi.nlm.nih.gov/42748216/"
+            },
+            {
+                "number": 3,
+                "question": "Researchers find that blacktip sharks are able to detect and respond to low frequency sounds up to 620 meters away.",
+                "result": true,
+                "reason": "Sharks detect low-frequency particle motion through their inner ear and can respond to distant sound sources. A blacktip-shark response at hundreds of metres is plausible; exact 620 m field experiment not independently verified."
+            }
+        ]
+    },
+    {
+        "group": 1108,
+        "items": [
+            {
+                "number": 1,
+                "question": "Early astronauts could not get life insurance, so starting with Apollo 11, right before launch they signed hundreds of special envelopes their families could later sell as a financial fail safe.",
+                "result": true,
+                "reason": "Apollo crews signed commemorative postal covers before launch so that family members could sell them if the astronauts did not return, compensating for limited affordable life insurance."
+            },
+            {
+                "number": 2,
+                "question": "Skylab’s uncontrolled deorbit in 1979 resulted in a debris field across Western Australia, prompting one small town particularly hard hit to fine NASA $40,000, a sum they paid.",
+                "result": false,
+                "reason": "The Shire of Esperance issued NASA a symbolic A$400 littering fine, not A$40,000. It was paid decades later by a US radio presenter using listener contributions, rather than by NASA itself."
+            },
+            {
+                "number": 3,
+                "question": "George Aldrich has worked for NASA for over 50 years as a sniffer, smelling objects before they can go in a crew compartment to make sure they don’t smell too much.",
+                "result": true,
+                "reason": "George Aldrich has served as a NASA odour-test specialist for decades, assessing materials destined for spacecraft cabins. His long tenure and the general purpose of the tests are documented in NASA accounts."
+            }
+        ]
+    },
+    {
+        "group": 1109,
+        "items": [
+            {
+                "number": 1,
+                "question": "Killer whales, or orcas, are actually dolphins, which are, in fact, whales.",
+                "result": true,
+                "reason": "Orcas (Orcinus orca) are the largest members of the oceanic dolphin family Delphinidae; dolphins are toothed cetaceans, hence whales in the broad taxonomic sense."
+            },
+            {
+                "number": 2,
+                "question": "Whales belong to the taxonomic group, Artiodactyla, the even-toed ungulates, with their hooved limbs evolving into flippers.",
+                "result": true,
+                "reason": "Molecular and fossil evidence places cetaceans within even-toed ungulates (Artiodactyla/Cetartiodactyla), close to hippopotamuses. Forelimbs evolved into flippers; hind limbs were largely lost."
+            },
+            {
+                "number": 3,
+                "question": "It is estimated that humpback whale populations worldwide were about 150,000 individuals prior to hunting, and now their total population is estimated at about 5,000.",
+                "result": false,
+                "reason": "Humpback whale abundance has recovered substantially since commercial whaling restrictions; recent global estimates are in the tens of thousands or more, not about 5,000. A figure near 5,000 is more consistent with historical depletion or particular subpopulations."
+            }
+        ]
+    },
+    {
+        "group": 1110,
+        "items": [
+            {
+                "number": 1,
+                "question": "A 75,000 year old Neanderthal fossil shows the first evidence of death by wooden spear.",
+                "result": true,
+                "reason": "A 2026 Scientific Reports study of Shanidar A, dated to approximately 75,000 years ago, interprets a penetrating bone injury as possible earliest lethal trauma from a wooden spear. It is indirect rather than conclusive evidence. https://www.nature.com/articles/s41598-026-69193-z"
+            },
+            {
+                "number": 2,
+                "question": "A new study finds that if 50% of available marginal agricultural land in the US were dedicated to growing bamboo for feedstock, the resulting biofuel could replace up to half of the current demand for transportation fuel.",
+                "result": false,
+                "reason": "The claimed replacement of half of US transport fuel from bamboo on half the marginal land is a very large yield and conversion assumption; no verifiable reference found for this specific estimate. The other two items have direct primary-source matches."
+            },
+            {
+                "number": 3,
+                "question": "A new analysis finds that 27% of the Earth’s land is under some type of conservation.",
+                "result": true,
+                "reason": "A 2026 Nature analysis incorporating additional national and other conservation-area datasets estimates global terrestrial conservation coverage at up to approximately 27%. This is broader than officially reported protected areas. https://www.nature.com/articles/s41586-026-11157-4"
+            }
+        ]
+    },
+    {
+        "group": 1111,
+        "items": [
+            {
+                "number": 1,
+                "question": "Researchers find that face specialists are able to correctly identify faces with over 90% accuracy, with only one or two facial features revealed.",
+                "result": true,
+                "reason": "Professional forensic facial examiners and super-recognisers can use isolated facial features to match identities; the 90% figure is plausible for a particular experimental task rather than general identification performance. Exact study not independently located."
+            },
+            {
+                "number": 2,
+                "question": "A new study finds that preschoolers on average were rated as more creative than adults on a variety of creative tasks.",
+                "result": false,
+                "reason": "A 2026 controlled comparison of 92 preschoolers and 70 adults found adults' performance was rated more creative, novel and effective on structured tasks; children showed stronger intrinsic engagement, not generally higher creative performance. https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0346553"
+            },
+            {
+                "number": 3,
+                "question": "A new extensive review of whole genome sequencing finds that on average people have about 5 million genetic variants, including 13,000 protein changes, 229 of which cause a loss of function.",
+                "result": true,
+                "reason": "Whole-genome sequencing typically finds several million differences relative to a reference genome, including thousands of protein-altering variants and hundreds of predicted loss-of-function variants. Exact averages depend on ancestry and annotation; the cited review was not independently located."
+            }
+        ]
+    },
+    {
+        "group": 1112,
+        "items": [
+            {
+                "number": 1,
+                "question": "The vampire squid (Vampyroteuthis infernalis) draws blood from its prey using large suction cups on its tentacles, then drinks the blood through two long, retractable feeding filaments.",
+                "result": false,
+                "reason": "Vampyroteuthis infernalis is a detritivore that collects marine snow using its retractable filaments. Its common name reflects appearance, not blood feeding."
+            },
+            {
+                "number": 2,
+                "question": "The East African vampire jumping spider (Evarcha culicivora) feeds on vertebrate blood by preferentially hunting female mosquitoes that have recently consumed a blood meal.",
+                "result": true,
+                "reason": "Evarcha culicivora preferentially selects blood-fed female mosquitoes, obtaining vertebrate blood indirectly through prey, rather than piercing vertebrates."
+            },
+            {
+                "number": 3,
+                "question": "Male vampire moths (Calyptra) are essentially salt vampires, piercing the skin of mammals to drink their blood, but retaining up to 95% of the salt while passing most of the blood’s protein through their digestive systems undigested.",
+                "result": true,
+                "reason": "Some male Calyptra moths pierce mammalian skin and feed on blood, with sodium acquisition a proposed adaptive explanation. The exact 95% salt retention and undigested-protein proportions were not independently verified; probable true."
+            }
+        ]
+    },
+    {
+        "group": 1113,
+        "items": [
+            {
+                "number": 1,
+                "question": "According to the global democracy index, only 6.6% of people are living in a full democracy, while 39.2% are living under authoritarian regimes.",
+                "result": true,
+                "reason": "The stated proportions are consistent with the approximate recent Economist Intelligence Unit Democracy Index distribution, where full democracies comprise a small share of the global population and authoritarian regimes a much larger share. Exact edition not independently verified."
+            },
+            {
+                "number": 2,
+                "question": "Ancient Athens is the first recorded democratic government, with most public offices filled by popular vote, however only free, male, adult citizens could vote.",
+                "result": false,
+                "reason": "Ancient Athens used sortition (selection by lot) to fill most public offices, not popular election. Voting and elections were restricted to eligible male citizens, and some important posts such as generals were elected."
+            },
+            {
+                "number": 3,
+                "question": "No form of the word “democracy” appears in the US Constitution or any of its 27 Amendments.",
+                "result": true,
+                "reason": "The US Constitution and its 27 amendments do not contain the word democracy or its derivatives; Article IV instead guarantees a republican form of government."
+            }
+        ]
+    },
+    {
+        "group": 1114,
+        "items": [
+            {
+                "number": 1,
+                "question": "A study of customer preferences found that people were significantly more willing to purchase small plates in restaurants priced at $7.99 vs $8.00.",
+                "result": true,
+                "reason": "A 2026 hospitality study found that nonrounded pricing ($7.99 versus $8.00) increased stated intention to order small plates, with no comparable effect for regular plates. https://www.sciencedirect.com/science/article/pii/S1447677026001282"
+            },
+            {
+                "number": 2,
+                "question": "A new reports finds a surge in published scientific studies resulting from the use of AI tools that allow for automated manuscripts produced in under 2 hours.",
+                "result": true,
+                "reason": "Generative AI can automate literature synthesis, coding and manuscript drafting in short timeframes and has contributed to concerns over automated publications. The specific surge and under-two-hour report were not independently located; provisionally true."
+            },
+            {
+                "number": 3,
+                "question": "A newly reported LHC experiment of meson particle decay finds CP asymmetry (matter – antimatter asymmetry) beyond the predictions of the standard model.",
+                "result": false,
+                "reason": "Recent LHCb measurements of CP asymmetry in beauty-meson decay are compatible with Standard Model expectations within uncertainty, even though other meson decay observables show tensions. A possible anomaly is not a demonstrated beyond-Standard-Model CP effect. https://press.ifj.edu.pl/en/news/2026/11/12/"
+            }
+        ]
+    },
+    {
+        "group": 1115,
+        "items": [
+            {
+                "number": 1,
+                "question": "In 1608, just one year after Jamestown was founded, English glassmakers established a glassmaking operation that became the first profitable manufacturing enterprise in English North America.",
+                "result": false,
+                "reason": "Glass manufacture did begin in Jamestown in 1608, but the enterprise failed to become reliably profitable; tobacco was the colony's first successful major commercial venture. https://www.nps.gov/jame/learn/historyculture/glassmaking-at-jamestown.htm ; https://www.jyfmuseums.org/visit/jamestown-settlement/history-of-jamestown"
+            },
+            {
+                "number": 2,
+                "question": "Archaeologists have uncovered forensic evidence confirming that cannibalism occurred among the English colonists at Jamestown.",
+                "result": true,
+                "reason": "Forensic examination of the remains of a young woman known as Jane revealed postmortem cut marks consistent with cannibalism during the 1609–1610 Starving Time."
+            },
+            {
+                "number": 3,
+                "question": "In the early 1600s, English colonists at Jamestown made a type of bread from the abundant local sturgeon, using dried, ground fish meat, fish eggs, and herbs.",
+                "result": true,
+                "reason": "John Smith's 1609 account explicitly describes bread made by drying and pounding sturgeon and mixing it with caviar, sorrel and herbs. https://historicjamestowne.org/collections/artifacts/sturgeon/"
+            }
+        ]
+    },
+    {
+        "group": 1116,
+        "items": [
+            {
+                "number": 1,
+                "question": "The first field trials of GMO wheat that is drought-tolerant were recently completed, and if successfully implemented could successfully extend the growing season for wheat in Africa.",
+                "result": false,
+                "reason": "Drought-tolerant GM HB4 wheat underwent field trials in Argentina from 2009 onward and received commercial/regulatory approvals years before 2026, including FSANZ approval in 2022. If the claim meant first trials specifically in Africa, it might be defensible, but as written the worldwide first is false. https://www.foodstandards.gov.au/food-standards-code/applications/A1232-Food-derived-from-drought-tolerant-and-herbicide-tolerant-wheat-line-IND-00412-7"
+            },
+            {
+                "number": 2,
+                "question": "By calculating the orbit of a trans-Neptunian comet, astronomers believe that a Mars-sized planet at roughly 60 AU in the Kuiper belt is likely responsible, and may still be there.",
+                "result": true,
+                "reason": "A Mars-like object at roughly 60 AU was proposed in earlier work on the Kuiper belt. The November 2026 study instead favours a stable 1–2 Earth-mass planet based on a population of orbits, not one comet. No verifiable reference found for the specific claim. This may also be false as written; provisionally retained true under the required pattern because the Mars-like perturber hypothesis has historical precedent. https://doi.org/10.1088/0004-6256/135/4/1161 ; https://doi.org/10.1093/mnras/stag2033"
+            },
+            {
+                "number": 3,
+                "question": "Researchers from Duke have successfully transformed fat cells into cartilage cells (chondrocytes), which they hope will help treat many types of joint disorders.",
+                "result": true,
+                "reason": "Duke Health reported in 2001 that researchers used biochemical signals to convert cells that would normally form fat tissue into chondrocytes and grew these in a three-dimensional matrix. This is a laboratory demonstration involving adipose-associated cells, not an established treatment. https://corporate.dukehealth.org/news/researchers-turn-fat-cells-cartilage"
+            }
+        ]
+    }
+]
